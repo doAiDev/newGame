@@ -1,0 +1,14 @@
+{
+  "name": "spacing-quiz",
+  "version": "1.0.0",
+  "description": "띄어쓰기 퀴즈 미니앱 for 앱인토스",
+  "scripts": {
+    "dev": "node build.mjs --dev",
+    "build": "node build.mjs",
+    "ait:build": "ait build",
+    "ait:deploy": "ait deploy"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^2.9.0"
+  }
+}
